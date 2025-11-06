@@ -1,4 +1,4 @@
-FROM docker.io/node:24.10-bookworm-slim
+FROM docker.io/node:25.1-bookworm-slim
 
 WORKDIR /app
 
